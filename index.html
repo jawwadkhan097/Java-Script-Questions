@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InterView Questions Day 03</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h2>
+        <ul>
+      <li>Create a button, on click of which a new h1 tag with text "MERN stack"
+      should be added above the button</li>
+      </ul>
+    </h2>
+        <button onclick="addHeading()">Add Heading</button>
+        <script>
+          function addHeading() {
+            let h1 = document.createElement("h1");
+            h1.innerText = "MERN stack";
+
+            let btn = document.querySelector("button");
+            document.body.insertBefore(h1, btn);
+          }
+        </script>
+
+        <h2> <ul>
+            <li>Write code to get the first h1 element from a webpage using DOM
+                </li></ul>
+            </h2>
+
+        <h2>
+          <ul>
+            <li>Write code to implement a timer clock using JavaScript (HH:MM:SS),
+          updating every second</li></ul>
+        </h2>
+        <h3 id="clock"></h3>
+
+        <script>
+          function showTime() {
+            let now = new Date();
+
+            let h = String(now.getHours());
+            let m = String(now.getMinutes());
+            let s = String(now.getSeconds());
+
+            document.getElementById("clock").innerText = h + ":" + m + ":" + s;
+          }
+
+          setInterval(showTime, 1000);
+          showTime();
+        </script>
+        <h2>
+            <ul>
+          <li>Create an HTML page with “Hello World” and a button “Replace Text” On
+          click, change text to “Welcome to Elevation Academy”
+        </li></ul></h2>
+        <h3 id="text">Hello World</h3>
+        <button onclick="replaceText()">Replace Text</button>
+
+        <script>
+          function replaceText() {
+            document.getElementById("text").innerText =
+              "Welcome to Elevation Academy";
+          }
+        </script>
+
+        <h2>
+          <ul>
+            <li>Create an HTML page with “Hello World” and a button “Hide Text” On
+          click, hide the text
+        </ul></li></h2>
+        <h3 id="hello">Hello World</h3>
+        <button onclick="hideText()">Hide Text</button>
+
+        <script>
+          function hideText() {
+            document.getElementById("hello").style.display = "none";
+          }
+        </script>
+        <script src="./index.js"></script>
+  </body>
+</html>
